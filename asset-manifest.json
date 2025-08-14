@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/stadia-map-demo2/static/css/main.323d7611.css",
+    "main.js": "/stadia-map-demo2/static/js/main.db6114bd.js",
+    "static/js/453.b5912db0.chunk.js": "/stadia-map-demo2/static/js/453.b5912db0.chunk.js",
+    "index.html": "/stadia-map-demo2/index.html",
+    "main.323d7611.css.map": "/stadia-map-demo2/static/css/main.323d7611.css.map",
+    "main.db6114bd.js.map": "/stadia-map-demo2/static/js/main.db6114bd.js.map",
+    "453.b5912db0.chunk.js.map": "/stadia-map-demo2/static/js/453.b5912db0.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.323d7611.css",
+    "static/js/main.db6114bd.js"
+  ]
+}
